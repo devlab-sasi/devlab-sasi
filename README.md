@@ -10,7 +10,7 @@ I hold an **M.S. in Data Science & Engineering from UC San Diego**.
 - 🔭 Currently building: agentic AI applications with LangChain and LangGraph
 - 💼 Open to: AI/ML and Generative AI engineering roles
 - 📍 California
-- 📫 Reach me: [LinkedIn URL]
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/sasi-m-y2k/)
 
 ---
 
