@@ -2,7 +2,7 @@
 
 **Senior Software Engineer | AI/ML & Generative AI Engineering**
 
-Senior software engineer and technical lead with **18+ years** of experience in enterprise software,
+Senior software engineer and technical lead with **15+ years** of experience in enterprise software,
 distributed systems and API-driven platforms. I've integrated ML-based credit decisioning services
 into production lending workflows, and I build hands-on projects in **agentic AI, RAG and MCP**.
 I hold an **M.S. in Data Science & Engineering from UC San Diego**.
